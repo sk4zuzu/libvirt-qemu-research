@@ -9,9 +9,9 @@ NAME := ubuntu
 #CHECKSUM := 253f8ad995aa4b735a5f8543b921363d
 
 RELEASE  := 26.04
-VERSION  := release-20260823
+VERSION  := release-20261108
 ARTIFACT := ubuntu-$(RELEASE)-server-cloudimg-amd64.img
-CHECKSUM := 2172ccc7ce7d58bdebb3192de1b14ce0
+CHECKSUM := 43fb3d2b80d88f1c5fac22e3711156a3
 
 CPUS      ?= 1
 MEMORY    ?= 2048
